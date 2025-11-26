@@ -1,114 +1,122 @@
-<p align="center">
-  <a href="" rel="noopener">
- <img width=200px height=200px src="https://i.imgur.com/6wj0hh6.jpg" alt="Project logo"></a>
-</p>
+# ⚽ Sistema de Gestión de Selección de Fútbol
 
-<h3 align="center">Project Title</h3>
-
-<div align="center">
-
-[![Status](https://img.shields.io/badge/status-active-success.svg)]()
-[![GitHub Issues](https://img.shields.io/github/issues/kylelobo/The-Documentation-Compendium.svg)](https://github.com/kylelobo/The-Documentation-Compendium/issues)
-[![GitHub Pull Requests](https://img.shields.io/github/issues-pr/kylelobo/The-Documentation-Compendium.svg)](https://github.com/kylelobo/The-Documentation-Compendium/pulls)
-[![License](https://img.shields.io/badge/license-MIT-blue.svg)](/LICENSE)
-
-</div>
+Un proyecto educativo en Java que demuestra el uso de **Programación Orientada a Objetos** y **Polimorfismo**, simulando la estructura de una selección de fútbol con futbolistas, entrenadores y masajistas.
 
 ---
 
-<p align="center"> Few lines describing your project.
-    <br> 
-</p>
+## 📋 Descripción
 
-## 📝 Table of Contents
+Este proyecto implementa un sistema que gestiona los diferentes integrantes de una selección de fútbol, utilizando:
 
-- [About](#about)
-- [Getting Started](#getting_started)
-- [Deployment](#deployment)
-- [Usage](#usage)
-- [Built Using](#built_using)
-- [TODO](../TODO.md)
-- [Contributing](../CONTRIBUTING.md)
-- [Authors](#authors)
-- [Acknowledgments](#acknowledgement)
+- **Herencia**: Clase base `IntegranteSeleccion` con subclases especializadas
+- **Polimorfismo**: Implementación de métodos sobrescritos para cada tipo de integrante
+- **Encapsulación**: Atributos privados con getters/setters
+- **Abstracción**: Comportamientos comunes y específicos bien definidos
 
-## 🧐 About <a name = "about"></a>
+---
 
-Write about 1-2 paragraphs describing the purpose of your project.
+## 🎯 Características Principales
 
-## 🏁 Getting Started <a name = "getting_started"></a>
+### 👤 Integrantes de la Selección
 
-These instructions will get you a copy of the project up and running on your local machine for development and testing purposes. See [deployment](#deployment) for notes on how to deploy the project on a live system.
+| Rol | Responsabilidades |
+|-----|------------------|
+| **Futbolista** | Entrenar, jugar partidos, descansar |
+| **Entrenador** | Planificar entrenamientos, dirigir partidos |
+| **Masajista** | Dar masajes, atender lesiones |
 
-### Prerequisites
+### 🔄 Funcionalidades Comunes
 
-What things you need to install the software and how to install them.
+Todos los integrantes pueden:
+- ✅ Concentrarse
+- ✅ Viajar a competiciones
+- ✅ Realizar actividades específicas de su rol
 
-```
-Give examples
-```
+---
 
-### Installing
+## 🛠️ Tecnologías
 
-A step by step series of examples that tell you how to get a development env running.
+- **Lenguaje**: Java 25
+- **Build Tool**: Gradle 9.2.1
+- **Testing**: JUnit Jupiter
+- **Dependencias**: Guava
 
-Say what the step will be
+---
 
-```
-Give the example
-```
-
-And repeat
+## 📦 Estructura del Proyecto
 
 ```
-until finished
+Futbol/
+├── app/
+│   ├── src/
+│   │   ├── main/java/com/example/Futbol/
+│   │   │   ├── App.java                 # Clase principal con ejemplo de uso
+│   │   │   ├── IntegranteSeleccion.java # Clase base (interfaz)
+│   │   │   ├── Futbolista.java          # Implementación para futbolistas
+│   │   │   ├── Entrenador.java          # Implementación para entrenadores
+│   │   │   └── Masajista.java           # Implementación para masajistas
+│   │   └── test/java/                   # Tests unitarios
+│   └── build.gradle                     # Configuración de Gradle
+└── README.md
 ```
 
-End with an example of getting some data out of the system or using it for a little demo.
+---
 
-## 🔧 Running the tests <a name = "tests"></a>
+## 🚀 Cómo Ejecutar
 
-Explain how to run the automated tests for this system.
+### Requisitos Previos
+- Java 25 o superior
+- Gradle 9.2.1
 
-### Break down into end to end tests
-
-Explain what these tests test and why
-
-```
-Give an example
-```
-
-### And coding style tests
-
-Explain what these tests test and why
-
-```
-Give an example
+### Compilar el Proyecto
+```bash
+gradle build
 ```
 
-## 🎈 Usage <a name="usage"></a>
+### Ejecutar la Aplicación
+```bash
+gradle run
+```
 
-Add notes about how to use the system.
+### Ejecutar Tests
+```bash
+gradle test
+```
 
-## 🚀 Deployment <a name = "deployment"></a>
+---
 
-Add additional notes about how to deploy this on a live system.
+## 💡 Ejemplo de Uso
 
-## ⛏️ Built Using <a name = "built_using"></a>
+El programa demuestra:
 
-- [MongoDB](https://www.mongodb.com/) - Database
-- [Express](https://expressjs.com/) - Server Framework
-- [VueJs](https://vuejs.org/) - Web Framework
-- [NodeJs](https://nodejs.org/en/) - Server Environment
+1. **Creación de integrantes** de diferentes tipos
+2. **Polimorfismo en acción**: iterar sobre integrantes y ejecutar sus métodos comunes
+3. **Downcasting**: acceso a métodos específicos de cada subclase
+4. **Output**: simulación de actividades de una selección de fútbol
 
-## ✍️ Authors <a name = "authors"></a>
+---
 
-- [@kylelobo](https://github.com/kylelobo) - Idea & Initial work
+## 📚 Conceptos de POO Implementados
 
-See also the list of [contributors](https://github.com/kylelobo/The-Documentation-Compendium/contributors) who participated in this project.
+- ✅ **Herencia**: Todas las clases heredan de `IntegranteSeleccion`
+- ✅ **Polimorfismo**: Métodos `concentrarse()` y `viajar()` sobrescritos
+- ✅ **Encapsulación**: Atributos privados con acceso controlado
+- ✅ **Abstracción**: Interfaz clara de comportamientos
 
-## 🎉 Acknowledgements <a name = "acknowledgement"></a>
+---
 
-- Hat tip to anyone whose code was used
-- Inspiration
-- References
+## 📝 Notas del Desarrollo
+
+Este proyecto es parte del programa **Talento Digital Java** y demuestra los principios fundamentales de la orientación a objetos aplicados a un contexto real del fútbol profesional.
+
+---
+
+## 👨‍💻 Autor
+
+Proyecto educativo desarrollado como parte del programa de formación en Java.
+
+---
+
+## 📄 Licencia
+
+Proyecto de uso educativo.
